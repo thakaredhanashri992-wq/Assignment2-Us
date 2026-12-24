@@ -1,5 +1,6 @@
 1. Donor
 Role: Uses the system to donate money to NGO campaigns.
+
 Responsibilities:
 - Register and log in.
 - View available NGO campaigns.
